@@ -1,0 +1,4 @@
+anthropic>=2.22
+numpy>=1.26
+pytest>=8          # tests only
+# matplotlib       # optional: evaluate.py also writes roc.png when installed
